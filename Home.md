@@ -9,5 +9,4 @@ Showing how things hang together.
 # Taxonomies
 I integrate some of the OFF-taxonomies.
 # Frameworks
-I use several frameworks: [[ManagedTagListView]], 
-
+I use several frameworks: [[ManagedTagListView]], [[SwiftyJSON]].
