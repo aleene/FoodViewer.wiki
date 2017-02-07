@@ -27,8 +27,10 @@ The preferences are set in a static tableview controller. It allows the user to 
 - setup his OFF user account
 - setup warnings for allergens
 
-### Level 2-detail : pageviewcontroller
-The info of a product has been divided into separate pages. The user can switch the pages by swiping left-right.
+### Level 2-detail : pageview controller
+The info of a product has been divided into separate pages. The user can switch the pages by swiping left-right. The pageview controller is also the place where the navigation buttons are implemented. These buttons are actios on the product that is currently visible.
+
+When the pageview controller is shown on a small size class device, the navigation bar will show a back button (to the products tvc).
 
 ### Level 3-pageviewcontroller pages
 Each page is a dynamic tableViewController with custom cells. The custom cells are mostly filled with standard interface elements.
