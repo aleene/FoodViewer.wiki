@@ -17,8 +17,16 @@ At the top-level is a master/detail viewcontroller. The master will present the 
 The master and detail contain a dummy navigation controller, which allows to add a navigation bars to the view controllers.
 
 ### Level 2-master : tableViewController
-The navigation controller embedded in the master controller contains a dynamic tableview controller with custom cells. The navigation bar contains a button for preferences and for scanning.
- 
+The navigation controller embedded in the master controller contains a dynamic tableview controller with custom cells. This navigation bar is for either application specific actions (preferences) or actions involving the list of products (adding by scanning). If the user pulls down the tableview a search bar will be presented, where he can type a barcode.
+
+#### Level 2-master-tableviewcontroller : preferences
+The preferences are set in a static tableview controller. It allows the user to set or change some items:
+- show salt or sodium
+- show data in joules or kcalories
+- delete the history
+- setup his OFF user account
+- setup warnings for allergens
+
 ### Level 2-detail : pageviewcontroller
 The info of a product has been divided into separate pages. The user can switch the pages by swiping left-right.
 
