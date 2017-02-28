@@ -45,7 +45,10 @@ Each page is a dynamic tableViewController with custom cells. The custom cells a
 There are several interface elements, where a special approach is used.
 
 ### Tag-lists
+A tag is one or more words belonging together. A tag can be translated into another language. In view-mode a tag is shown as a separate element. In edit-mode a tag can be deleted and created as separate elements.
 
 ### Images
 The user can add new images, either from the photo library, or the camera. For this the standard Apple UIImagePicker library is used. Once an image is available, the user can select the part of the image, that must be uploaded. Image are uploaded into three categories: front-, ingredients-, nutrition-image.
 
+
+### Taxonomy
