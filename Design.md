@@ -1,4 +1,4 @@
-# Design
+# Design principles
 ## Apple guidelines
 Follow the Apple guidelines as much as possible and insofar available. This should give usage familiarity to the user of the app. This also means that the standard viewcontrollers offered by Apple will be used.
 
@@ -7,7 +7,11 @@ The app will using autolayout, so that it can be viewed on any size, landscape o
 
 An exception is the popover, which only available on the iPad and needs special work to adapt to smaller size classes.
 
-## High level design
+## Modes
+The app is based around the idea of modes: a view-mode and an edit-mode. In view-mode the user can see all the details of a product. In edit-mode the user can change all the fields of a product, adding images and selecting images.
+A disadvantage of this approach is that it puts an extra step for adding images. Hoever it is clearer what a user can do.
+
+## The ViewControllers
 The relation between screens is defined in the Storyboard and uses standard Apple view controllers.
  
 ### Top-level : master/detail
