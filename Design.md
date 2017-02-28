@@ -52,3 +52,6 @@ The user can add new images, either from the photo library, or the camera. For t
 
 
 ### Taxonomy
+
+### Map
+Several product-fields contain geographic data. Using the apple geograhic intreface 
