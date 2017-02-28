@@ -40,3 +40,12 @@ When the pageview controller is shown on a small size class device, the navigati
 
 ### Level 3-pageviewcontroller pages
 Each page is a dynamic tableViewController with custom cells. The custom cells are mostly filled with standard interface elements. If a cell contains an image, one can tap a disclosure to see the image in a new viewcontroller.
+
+## Interface elements
+There are several interface elements, where a special approach is used.
+
+### Tag-lists
+
+### Images
+The user can add new images, either from the photo library, or the camera. For this the standard Apple UIImagePicker library is used. Once an image is available, the user can select the part of the image, that must be uploaded. Image are uploaded into three categories: front-, ingredients-, nutrition-image.
+
