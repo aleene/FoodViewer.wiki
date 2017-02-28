@@ -21,7 +21,8 @@ At the top-level is a master/detail viewcontroller. The master will present the 
 The master and detail contain a dummy navigation controller, which allows to add a navigation bars to the view controllers. No functionality is added on this level.
 
 ### Level 2-master : tableViewController
-The navigation controller embedded in the master controller contains a dynamic tableview controller with custom cells. This navigation bar is for either application specific actions (preferences) or actions involving the list of products (adding by scanning). If the user pulls down the tableview a search bar will be presented, where he can type a barcode.
+The navigation controller embedded in the master controller contains a dynamic tableview controller with custom cells. This navigation bar is for either application specific actions (preferences) or actions involving the list of products (adding by scanning). 
+If the user pulls down the tableview a search bar will be presented, where he can type a barcode. If the barcode is not available on OFF, an alert is presented. The alert allows the user to create a new product on OFF, which the user can define by editing the fields.
 An idea is to embed this in a tabViewController, with a tab for different product lists.
 
 #### Level 2-master-tableviewcontroller : preferences
