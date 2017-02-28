@@ -54,4 +54,4 @@ The user can add new images, either from the photo library, or the camera. For t
 ### Taxonomy
 
 ### Map
-Several product-fields contain geographic data. Using the apple geograhic intreface 
+Several product-fields (ingredient origin, producer location, store location) contain geographic data. Using the apple geograhic interface (TBD), the tagged fields are transformed into a geographic location. 
