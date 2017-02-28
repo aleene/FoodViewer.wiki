@@ -18,10 +18,11 @@ The relation between screens is defined in the Storyboard and uses standard Appl
 At the top-level is a master/detail viewcontroller. The master will present the list (or lists if we move to a tabController) of products. The detail will show an individual product, based on the selection of a product in the master. This design will morph into a navigation controller on an iPhone.
 
 ### Level 1 : navigation
-The master and detail contain a dummy navigation controller, which allows to add a navigation bars to the view controllers.
+The master and detail contain a dummy navigation controller, which allows to add a navigation bars to the view controllers. No functionality is added on this level.
 
 ### Level 2-master : tableViewController
 The navigation controller embedded in the master controller contains a dynamic tableview controller with custom cells. This navigation bar is for either application specific actions (preferences) or actions involving the list of products (adding by scanning). If the user pulls down the tableview a search bar will be presented, where he can type a barcode.
+An idea is to embed this in a tabViewController, with a tab for different product lists.
 
 #### Level 2-master-tableviewcontroller : preferences
 The preferences are set in a static tableview controller. It allows the user to set or change some items:
