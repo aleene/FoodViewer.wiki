@@ -38,4 +38,4 @@ The info of a product has been divided into separate pages. The user can switch 
 When the pageview controller is shown on a small size class device, the navigation bar will show a back button (to the products tvc).
 
 ### Level 3-pageviewcontroller pages
-Each page is a dynamic tableViewController with custom cells. The custom cells are mostly filled with standard interface elements.
+Each page is a dynamic tableViewController with custom cells. The custom cells are mostly filled with standard interface elements. If a cell contains an image, one can tap a disclosure to see the image in a new viewcontroller.
