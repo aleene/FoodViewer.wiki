@@ -30,6 +30,7 @@ The following standard documents have been found for nutrition tables:
 6. United States: [[https://www.fda.gov/Food/GuidanceRegulation/GuidanceDocumentsRegulatoryInformation/LabelingNutrition/ucm385663.htm][FDA - new]]
 
 ** Overview
+Products in the off-database have been checked in order to ascertain which type of nutrition table style is used in a country.
 |-
 | Country | Code | Style | Source | Remarks
 |-
