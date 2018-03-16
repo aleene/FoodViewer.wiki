@@ -9,6 +9,7 @@
 3. Australia: kJ, 100g+serving, (energy, prot, fat, sat, carb, sug, (fibre,) sodium)
 4. Azerbeijan: kJ, 100g (prot, fat, carb, energy)
 5. Bahrain: kcal, 100g (energy, prot, fat, carb, fiber, organic acids, unsat fatty acids, chol)
+6. Belarus: kcal/kJ, 100g, (prot, fat, carbs, energy)
 ** Overview
 |-
 | Country | Code | Style | Source | Remarks
@@ -51,5 +52,5 @@
 |-
 | Barbados | bb | ? | off | no products
 |-
-| Belarus | by | ? | off | to few products
+| Belarus | by | belarus | off | to few products
 |-
