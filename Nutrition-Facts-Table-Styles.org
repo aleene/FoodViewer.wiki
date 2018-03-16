@@ -22,6 +22,7 @@ The following standard documents have been found for nutrition tables:
 1. Canada:
 2. China: [[https://members.wto.org/crnattachments/2010/tbt/chn/10_1580_00_x.pdf][In chinese]]( [[https://gain.fas.usda.gov/Recent%20GAIN%20Publications/General%20Rules%20for%20Nutrition%20Labeling%20of%20Prepackaged%20Foods%20_Beijing_China%20-%20Peoples%20Republic%20of_1-9-2013.pdf][Translation]])
 3. Europe:
+4. Hong kong: [[http://www.cfs.gov.hk/english/faq/faq_14.html][FAQ]]
 4. United States
 
 ** Overview
