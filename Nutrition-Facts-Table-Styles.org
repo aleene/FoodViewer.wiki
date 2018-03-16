@@ -5,9 +5,9 @@
 
 ** Overview
 |-
-| Country || Code || Energy || Units || Elements || Source
+| Country | Code | Energy | Units | Elements | Daily Values | Source
 |-
-| || Ferrous sulfate monohydrate || 0.33
+| Afghanistan | af | ? | ? | ? | ? | off
 |-
 | || Ferric oxide || 0.71
 |-
