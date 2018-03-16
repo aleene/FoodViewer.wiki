@@ -4,4 +4,4 @@
 * Energy units - can be expressed as kJ / kcal / Cal.
 
 ## Overview
-Country | code | units | per | elements | refs
+Country ! code ! units ! per ! elements ! refs
