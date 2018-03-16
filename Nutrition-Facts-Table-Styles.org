@@ -127,3 +127,10 @@ Products in the off-database have been checked in order to ascertain which type 
 |-
 | Bermuda | bm | ? | off | no products
 |-
+
+** App support
+FoodViewer should support the existence of these various nutrition table styles. There seems to be a larg variety of presenting the nutrition data. There are standards set by governments and producers seem to invent their own. We will use only the official standards. There are two parts requir d for the app entry and display.
+
+*** Display
+
+*** Entry
