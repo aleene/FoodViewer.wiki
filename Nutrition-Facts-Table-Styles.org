@@ -7,15 +7,15 @@
 1. Europe: kJ, 100g, (energy, fat, sat, carb, sug, prot, salt)
 ** Overview
 |-
-| Country | Code | Style | Source
+| Country | Code | Style | Source | Remarks
 |-
-| Afghanistan | af | ? | off
+| Afghanistan | af | ? | off |
 |-
-| Åland islands | ax | ? | off
+| Åland islands | ax | ? | off |
 |-
-| Albania | al | europe | off, exceptions
+| Albania | al | europe | off | exceptions
 |-
-| || Iodure de potassium || 0.79
+| Algeria | dz | europe | off | import products
 |-
 | Copper || Copper sulfate pentahydrate  || 0.25-0.27
 |-
