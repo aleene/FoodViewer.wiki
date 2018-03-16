@@ -1,4 +1,5 @@
 * Nutrition Facts Tables styles
+There are in the world many ways to present the nutrients of food products. Some countries have set a standard (en might enforce it), other leave it to the producers. This document presents an overview of the styles.
 
 ** Style elements
 1. Energy units - can be expressed as kJ / kcal / Cal.
@@ -15,6 +16,13 @@
 5. Bahrain: kcal, 100g (energy, prot, fat, carb, fiber, organic acids, unsat fatty acids, chol)
 6. Belarus: kcal/kJ, 100g, (prot, fat, carbs, energy)
 7. Benin: kcal, 100g, (ener, fat, sodium, carbs, fiber, sugar, prot)
+
+** Standards
+The following standard documents have been found for nutrition tables:
+1. Canada:
+2. China:
+3. Europe:
+4. United States
 
 ** Overview
 |-
