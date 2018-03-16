@@ -2,6 +2,10 @@
 
 ** Style elements
 1. Energy units - can be expressed as kJ / kcal / Cal.
+2. Weight unit - per 100g/100ml or per serving.
+3. Required nutrients - the nutrients that must appear on the label.
+4. Order - the order in which the nutrients appear.
+5. Daily values - the percentage of the daily requirements per serving.
 
 ** Styles
 1. Europe: kJ, 100g, (energy, fat, sat, carb, sug, prot, salt)
