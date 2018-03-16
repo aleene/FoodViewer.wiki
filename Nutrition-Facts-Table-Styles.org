@@ -33,33 +33,31 @@ The standards compared:
 |-
 | | ca | cn | eu | hk | in | mx | us | us-old
 |-
-| Cal | kJ | kJ | kJ | kJ | 3 | Cal | Cal
+| | Cal | kJ | kJ | kJ | kJ | 3 | Cal | Cal
 |-
-| serv | 100g | 100g | 100g | 100g | 100g | serv | serv
+| | serv | 100g | 100g | 100g | 100g | 100g | serv | serv
 |-
-| En. | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
-|-|-
-| Fat | Energy | Weight | En. | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
+| En. | 1 | 1 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
 |-
-| EU | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
-|-|-
-| Sat. | Energy | Weight | En. | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
+| Fat | 2 | 3 | En. | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
 |-
-| Carb. | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
-|-|-
-| Sug. | Energy | Weight | En. | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
+| Sat. | 3 | 4 | En. | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
 |-
-| Prot | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+| Carb. | 4 | 6 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
 |-
-| Salt | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+| Sug. | 5 | 7 | En. | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
 |-
-| Sodium | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+| Prot | 6 | 2 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
 |-
-| Trans | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+| Salt | 7 | - | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
 |-
-| Fiber | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+| Sodium | - | 8 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
 |-
-| Chol | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+| Trans | - | 5 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-
+| Fiber | - | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-
+| Chol | - | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
 |-
 
 ** Overview
