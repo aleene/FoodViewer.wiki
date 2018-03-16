@@ -9,12 +9,6 @@ There are in the world many ways to present the nutrients of food products. Some
 5. Daily values - the percentage of the daily requirements per serving.
 
 ** Styles
-The various styles that are found
-|-
-| Standard | Energy | Weight | En. | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
-|-
-| EU | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
-|-
 1. Europe: kJ, 100g, (energy, fat, sat, carb, sug, prot, salt)
 2. Argentina: kcal, portion (energy, carb, prot, fat, sat, trans, chol, fiber, sodium), daily values
 3. Australia: kJ, 100g+serving, (energy, prot, fat, sat, carb, sug, (fibre,) sodium)
@@ -34,6 +28,39 @@ The following standard documents have been found for nutrition tables:
 5. India: [[http://fda.up.nic.in/Legislation/regulations_2011/Food%20Safety%20and%20standards%20(Packaging%20and%20Labelling)%20regulation,%202011.pdf][Standard]]
 6. Mexico: [[http://dof.gob.mx/nota_detalle.php?codigo=5137518&fecha=05/04/2010][NOM-051-SCFI/SSA1-2010]]
 6. United States: [[https://www.fda.gov/Food/GuidanceRegulation/GuidanceDocumentsRegulatoryInformation/LabelingNutrition/ucm385663.htm][FDA - new]]
+
+The standards compared:
+|-
+| | ca | cn | eu | hk | in | mx | us | us-old
+|-
+| Cal | kJ | kJ | kJ | kJ | 3 | Cal | Cal
+|-
+| serv | 100g | 100g | 100g | 100g | 100g | serv | serv
+|-
+| En. | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-|-
+| Fat | Energy | Weight | En. | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
+|-
+| EU | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-|-
+| Sat. | Energy | Weight | En. | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
+|-
+| Carb. | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-|-
+| Sug. | Energy | Weight | En. | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
+|-
+| Prot | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-
+| Salt | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-
+| Sodium | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-
+| Trans | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-
+| Fiber | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-
+| Chol | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-
 
 ** Overview
 Products in the off-database have been checked in order to ascertain which type of nutrition table style is used in a country.
