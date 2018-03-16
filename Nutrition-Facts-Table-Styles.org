@@ -5,6 +5,7 @@
 
 ** Styles
 1. Europe: kJ, 100g, (energy, fat, sat, carb, sug, prot, salt)
+2. Argentina: kcal, portion (energy, carb, prot, fat, sat, trans, chol, fiber, sodium), daily values
 ** Overview
 |-
 | Country | Code | Style | Source | Remarks
@@ -28,4 +29,6 @@
 | Antarctic | aq | ? | off | no products
 |-
 | Antigua | ag | ? | off | no products
+|-
+| Argentina | ar | argentina | off | not clear
 |-
