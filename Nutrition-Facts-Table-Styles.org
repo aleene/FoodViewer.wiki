@@ -11,13 +11,13 @@
 |-
 | Afghanistan | af | ? | off |
 |-
-| Åland islands | ax | ? | off |
+| Åland islands | ax | ? | off | no products
 |-
 | Albania | al | europe | off | exceptions
 |-
 | Algeria | dz | europe | off | import products
 |-
-| Copper || Copper sulfate pentahydrate  || 0.25-0.27
+| Am. Samoa | as | ? | off | no products
 |-
 | Zinc || Zinc oxide / Oxyde de zinc || 0.714
 |-
