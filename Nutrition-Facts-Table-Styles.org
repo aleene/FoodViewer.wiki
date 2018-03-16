@@ -10,6 +10,8 @@
 4. Azerbeijan: kJ, 100g (prot, fat, carb, energy)
 5. Bahrain: kcal, 100g (energy, prot, fat, carb, fiber, organic acids, unsat fatty acids, chol)
 6. Belarus: kcal/kJ, 100g, (prot, fat, carbs, energy)
+7. Benin: kcal, 100g, (ener, fat, sodium, carbs, fiber, sugar, prot)
+
 ** Overview
 |-
 | Country | Code | Style | Source | Remarks
@@ -57,4 +59,6 @@
 | Belgium | be | europe | off | -
 |-
 | Belize | bz | europe | off | -
+|-
+| Benin | bj | benin | off | -
 |-
