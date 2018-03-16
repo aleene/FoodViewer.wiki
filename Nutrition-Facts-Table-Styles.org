@@ -54,3 +54,5 @@
 |-
 | Belarus | by | belarus | off | to few products
 |-
+| Belgium | be | europe | off | -
+|-
