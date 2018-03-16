@@ -66,3 +66,5 @@
 |-
 | Benin | bj | benin | off | to few products
 |-
+| Bermuda | bm | ? | off | no products
+|-
