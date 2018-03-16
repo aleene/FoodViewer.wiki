@@ -60,5 +60,5 @@
 |-
 | Belize | bz | europe | off | -
 |-
-| Benin | bj | benin | off | -
+| Benin | bj | benin | off | to few products
 |-
