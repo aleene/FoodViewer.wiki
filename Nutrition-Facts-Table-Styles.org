@@ -51,3 +51,5 @@
 |-
 | Barbados | bb | ? | off | no products
 |-
+| Belarus | by | ? | off | to few products
+|-
