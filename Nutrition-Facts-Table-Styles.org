@@ -135,3 +135,4 @@ FoodViewer should support the existence of these various nutrition table styles.
 The app should display the nutritional info in the table style the user wants. The user could specify this in the preferences. If nothing is specified the app should use a default. The default is the style, which corresponds to the regulation of the users location. If the location has not a regulation, it defaults to the european style. Alternative the style is defined by what is found on the packaging. Unfortunately off does not allow us to set and retrieve this.
 
 *** Entry
+In FoodViewer the user has the possibility to add nutrients one by one through selection in a popover. In order to expediate the entry process, the user can prepopulate the nutrition table. For this he has to select a table style in a popover. This presupposes that the user is able to recognize the table style. Maybe we can help the user with a sample image.
