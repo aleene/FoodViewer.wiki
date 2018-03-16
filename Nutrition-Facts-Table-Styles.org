@@ -9,6 +9,12 @@ There are in the world many ways to present the nutrients of food products. Some
 5. Daily values - the percentage of the daily requirements per serving.
 
 ** Styles
+The various styles that are found
+|-
+| Standard | Energy | Weight | En. | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
+|-
+| EU | kJ | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-
 1. Europe: kJ, 100g, (energy, fat, sat, carb, sug, prot, salt)
 2. Argentina: kcal, portion (energy, carb, prot, fat, sat, trans, chol, fiber, sodium), daily values
 3. Australia: kJ, 100g+serving, (energy, prot, fat, sat, carb, sug, (fibre,) sodium)
