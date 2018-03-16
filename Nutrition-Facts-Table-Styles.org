@@ -56,3 +56,5 @@
 |-
 | Belgium | be | europe | off | -
 |-
+| Belize | bz | europe | off | -
+|-
