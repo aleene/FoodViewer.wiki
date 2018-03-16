@@ -39,25 +39,33 @@ The standards compared:
 |-
 | En. | 1 | 1 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
 |-
-| Fat | 2 | 3 | En. | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
+| Fat | 2 | 3 | 2 | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
 |-
-| Sat. | 3 | 4 | En. | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
+| Sat. | 3 | 4 | 3 | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
 |-
-| Carb. | 4 | 6 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+| Carb. | 7 | 6 | 4 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
 |-
-| Sug. | 5 | 7 | En. | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
+| Sug. | 9 | 7 | 5 | Fat | Sat. | Carb. | Sug. | Prot | Salt | Sodium | Trans | Chol | Fiber
 |-
-| Prot | 6 | 2 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+| Prot | 10 | 2 | 6 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
 |-
-| Salt | 7 | - | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+| Salt | - | - | 7 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
 |-
-| Sodium | - | 8 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+| Sodium | 6 | 8 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
 |-
-| Trans | - | 5 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+| Trans | 4 | 5 | - | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
 |-
-| Fiber | - | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+| Fiber | 8 | - | - | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
 |-
-| Chol | - | 100g | 1 | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+| Chol | 5 | - | - | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-
+| Vit. A | 11 | - | - | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-
+| Vit. C | 12 | - | - | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-
+| Ca | 13 | - | - | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
+|-
+| Fe | 14 | - | - | 2 | 3 | 4 | 5 | 6 | 7 | - | - | - | - | - | - | -
 |-
 
 ** Overview
