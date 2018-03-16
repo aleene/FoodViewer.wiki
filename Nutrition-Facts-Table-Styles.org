@@ -42,5 +42,5 @@
 |-
 | Austria | at | europe | off | -
 |-
-| Axerbeijan | az | azerbeijan | off | 1 product
+| Axerbeijan | az | ? | off | not clear imports
 |-
