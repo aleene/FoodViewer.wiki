@@ -8,6 +8,7 @@
 2. Argentina: kcal, portion (energy, carb, prot, fat, sat, trans, chol, fiber, sodium), daily values
 3. Australia: kJ, 100g+serving, (energy, prot, fat, sat, carb, sug, (fibre,) sodium)
 4. Azerbeijan: kJ, 100g (prot, fat, carb, energy)
+5. Bahrain: kcal, 100g (energy, prot, fat, carb, fiber, organic acids, unsat fatty acids, chol)
 ** Overview
 |-
 | Country | Code | Style | Source | Remarks
@@ -42,5 +43,11 @@
 |-
 | Austria | at | europe | off | -
 |-
-| Axerbeijan | az | ? | off | not clear imports
+| Azerbeijan | az | ? | off | not clear imports
+|-
+| Bahrain | bh | bahrain | off | to few products
+|-
+| Bangla Desh | bd | ? | off | to few products
+|-
+| Barbados | bb | ? | off | no products
 |-
