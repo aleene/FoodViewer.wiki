@@ -7,6 +7,7 @@
 1. Europe: kJ, 100g, (energy, fat, sat, carb, sug, prot, salt)
 2. Argentina: kcal, portion (energy, carb, prot, fat, sat, trans, chol, fiber, sodium), daily values
 3. Australia: kJ, 100g+serving, (energy, prot, fat, sat, carb, sug, (fibre,) sodium)
+4. Azerbeijan: kJ, 100g (prot, fat, carb, energy)
 ** Overview
 |-
 | Country | Code | Style | Source | Remarks
@@ -40,4 +41,6 @@
 | Australia | au | australia | off | -
 |-
 | Austria | at | europe | off | -
+|-
+| Axerbeijan | az | azerbeijan | off | 1 product
 |-
