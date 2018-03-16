@@ -32,3 +32,5 @@
 |-
 | Argentina | ar | argentina | off | not clear
 |-
+| Armenia | am | ? | off | no tables
+|-
