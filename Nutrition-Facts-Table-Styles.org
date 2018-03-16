@@ -9,7 +9,7 @@
 |-
 | Country | Code | Style | Source | Remarks
 |-
-| Afghanistan | af | ? | off |
+| Afghanistan | af | ? | off | no products
 |-
 | Åland islands | ax | ? | off | no products
 |-
@@ -21,5 +21,5 @@
 |-
 | Andorra | ad | europe | off | import products
 |-
-| Angola | ao | ? | of | no tables
+| Angola | ao | ? | off | no tables
 |-
