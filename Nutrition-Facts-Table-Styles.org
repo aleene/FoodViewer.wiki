@@ -3,15 +3,17 @@
 ** Style elements
 1. Energy units - can be expressed as kJ / kcal / Cal.
 
+** Styles
+1. Europe: kJ, 100g, (energy, fat, sat, carb, sug, prot, salt)
 ** Overview
 |-
-| Country | Code | Energy | Units | Elements | Daily Values | Source
+| Country | Code | Style | Source
 |-
-| Afghanistan | af | ? | ? | ? | ? | off
+| Afghanistan | af | ? | off
 |-
-| Åland islands | ax | ? | ? | ? | ? | off
+| Åland islands | ax | ? | off
 |-
-| Albania | al | KJ | 100g | europe | no | off
+| Albania | al | europe | off, exceptions
 |-
 | || Iodure de potassium || 0.79
 |-
