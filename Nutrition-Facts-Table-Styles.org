@@ -132,5 +132,6 @@ Products in the off-database have been checked in order to ascertain which type 
 FoodViewer should support the existence of these various nutrition table styles. There seems to be a larg variety of presenting the nutrition data. There are standards set by governments and producers seem to invent their own. We will use only the official standards. There are two parts requir d for the app entry and display.
 
 *** Display
+The app should display the nutritional info in the table style the user wants. The user could specify this in the preferences. If nothing is specified the app should use a default. The default is the style, which corresponds to the regulation of the users location. If the location has not a regulation, it defaults to the european style. Alternative the style is defined by what is found on the packaging. Unfortunately off does not allow us to set and retrieve this.
 
 *** Entry
