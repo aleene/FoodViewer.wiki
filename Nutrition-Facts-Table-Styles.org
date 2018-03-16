@@ -34,3 +34,5 @@
 |-
 | Armenia | am | ? | off | no tables
 |-
+| Aruba | aw | ? | off | no tables
+|-
