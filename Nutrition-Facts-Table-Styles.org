@@ -22,6 +22,7 @@ There are in the world many ways to present the nutrients of food products. Some
 The following standard documents have been found for nutrition tables:
 1. Australia New Zealand: [[http://www.foodstandards.gov.au/code/Pages/default.aspx][Australia New Zealand Food Standards Code]]
 1. Canada: [[http://www.inspection.gc.ca/food/labelling/food-labelling-for-industry/nutrition-labelling/eng/1386881685057/1386881685870][Nutrition Labelling]]
+2. Chile: [[https://gain.fas.usda.gov/Recent%20GAIN%20Publications/Food%20and%20Agricultural%20Import%20Regulations%20and%20Standards%20-%20Narrative_Santiago_Chile_11-18-2013.pdf][Decree 977]]
 2. China: [[https://members.wto.org/crnattachments/2010/tbt/chn/10_1580_00_x.pdf][In chinese]]( [[https://gain.fas.usda.gov/Recent%20GAIN%20Publications/General%20Rules%20for%20Nutrition%20Labeling%20of%20Prepackaged%20Foods%20_Beijing_China%20-%20Peoples%20Republic%20of_1-9-2013.pdf][Translation]])
 3. Europe: [[Regulation (EU) No 1169/2011][Standard]]
 4. Hong kong: [[http://www.cfs.gov.hk/english/faq/faq_14.html][FAQ]]
@@ -31,47 +32,47 @@ The following standard documents have been found for nutrition tables:
 
 The standards compared:
 |-
-| | ca | cn | eu | hk | in | mx | us | us-old
+| | ca | cl | cn | eu | hk | in | mx | us | us-old
 |-
-| | Cal | kJ | kJ | kJ | kJ | 3 | Cal | Cal
+| | Cal | Cal | kJ | kJ | kJ | kJ | 3 | Cal | Cal
 |-
-| | serv | 100g | 100g | 100g | 100g | 100g | serv | serv
+| | serv | 100g | 100g | 100g | 100g | 100g | 100g | serv | serv
 |-
-| En. | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 
+| En. | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 |-
-| Fat | 2 | 3 | 2 | 3 | 2 | 3 | 2 | 2 |
+| Fat | 2 | 3 | 3 | 2 | 3 | 2 | 3 | 2 | 2 |
 |-
-| Sat. | 3 | 4 | 3 | 4 | - | - | 3 | 3 |
+| Sat. | 3 | - | 4 | 3 | 4 | - | - | 3 | 3 |
 |-
-| Carb. | 7 | 6 | 4 | 6| 3 | 4 | 7 | 7 | 
+| Carb. | 7 | 4 | 6 | 4 | 6| 3 | 4 | 7 | 7 | 
 |-
-| Sug. | 9 | 7 | 5 | 7 | - | - | 9 | 9 | 
+| Sug. | 9 | - | 7 | 5 | 7 | - | - | 9 | 9 | 
 |-
-| Add. Sug. | - | - | - | - | - | - | 10 | - | 
+| Add. Sug. | - | - | - | - | - | - | - | 10 | - | 
 |-
-| Prot | 10 | 2 | 6 | 2 | 4 | 2 | 11 | 10 |  
+| Prot | 10 | 2 | 2 | 6 | 2 | 4 | 2 | 11 | 10 |  
 |-
-| Salt | - | - | 7 | - | - | - | - | - |   
+| Salt | - | - | - | 7 | - | - | - | - | - |   
 |-
-| Sodium | 6 | 8 | - | 8 | - | 6 | 6 | 6 |  
+| Sodium | 6 | - | 8 | - | 8 | - | 6 | 6 | 6 |  
 |-
-| Trans | 4 | 5 | - | 5 | - | - | 4 | 4 |   
+| Trans | 4 | - | 5 | - | 5 | - | - | 4 | 4 |   
 |-
-| Fiber | 8 | - | - | - | - | 5 | 8 | 8 |  
+| Fiber | 8 | - | - | - | - | - | 5 | 8 | 8 |  
 |-
-| Chol | 5 | - | - | - | - | - | 5 | 5 |  
+| Chol | 5 | - | - | - | - | - | - | 5 | 5 |  
 |-
-| Vit. A | 11 | - | - | - | - | - | - | 11 | 
+| Vit. A | 11 | - | - | - | - | - | - | - | 11 | 
 |-
-| Vit. C | 12 | - | - | - | - | - | - | 12 | 
+| Vit. C | 12 | - | - | - | - | - | - | - | 12 | 
 |-
-| Vit. D | - | - | - | - | - | - | 12 | - | 
+| Vit. D | - | - | - | - | - | - | - | 12 | - | 
 |-
-| Ca | 13 | - | - | - | - | - | 13 | 13 | 
+| Ca | 13 | - | - | - | - | - | - | 13 | 13 | 
 |-
-| Fe | 14 | - | - | - | - | - | 14 | 14 | 
+| Fe | 14 | - | - | - | - | - | - | 14 | 14 | 
 |-
-| K | - | - | - | - | - | - | 15 | - | 
+| K | - | - | - | - | - | - | - | 15 | - | 
 |-
 
 ** Overview
