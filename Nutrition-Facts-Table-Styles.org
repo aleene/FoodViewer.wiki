@@ -137,3 +137,4 @@ The app should display the nutritional info in the table style the user wants. T
 
 *** Entry
 In FoodViewer the user has the possibility to add nutrients one by one through selection in a popover. In order to expediate the entry process, the user can prepopulate the nutrition table. For this he has to select a table style in a popover. This presupposes that the user is able to recognize the table style. Maybe we can help the user with a sample image.
+We can also use a more simple approach by offering just two options: small and extended. The small one combines the eu version with trans fats and sodium. The extended sets all possible values (us + us old, no salt).
