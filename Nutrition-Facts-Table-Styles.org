@@ -1,5 +1,5 @@
 * Nutrition Facts Tables styles
-There are in the world many ways to present the nutrients of food products. Some countries have set a standard (en might enforce it), other leave it to the producers. This document presents an overview of the styles.
+There are in the world many ways to present the nutrients of food products. Some countries have set a standard (and might enforce it), other leave it to the producers. This document presents an overview of the styles.
 
 ** Style elements
 1. Energy units - can be expressed as kJ / kcal / Cal.
@@ -17,7 +17,7 @@ There are in the world many ways to present the nutrients of food products. Some
 6. Belarus: kcal/kJ, 100g, (prot, fat, carbs, energy)
 7. Benin: kcal, 100g, (ener, fat, sodium, carbs, fiber, sugar, prot)
 8. India: kcal, 100g, (energy, protein, carb, sugar, fat) !no sodium required!
-
+9. Japan: kcal, serv, (energy, protein, fat, carb, sodium)
 ** Standards
 The following standard documents have been found for nutrition tables:
 1. Australia New Zealand: [[http://www.foodstandards.gov.au/code/Pages/default.aspx][Australia New Zealand Food Standards Code]]
