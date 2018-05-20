@@ -32,21 +32,21 @@ The following standard documents have been found for nutrition tables:
 
 The standards compared:
 |-
-| | ca | cl | cn | eu | hk | in | mx | us | us-old
+| | ca | cl | cn | eu | jp | in | mx | us | us-old
 |-
-| | Cal | Cal | kJ | kJ | kJ | kJ | 3 | Cal | Cal
+| | Cal | Cal | kJ | kJ | kcal | kJ | 3 | Cal | Cal
 |-
-| | serv | 100g | 100g | 100g | 100g | 100g | 100g | serv | serv
+| | serv | 100g | 100g | 100g | serv | 100g | 100g | serv | serv
 |-
 | En. | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 |-
 | Fat | 2 | 3 | 3 | 2 | 3 | 2 | 3 | 2 | 2 |
 |-
-| Sat. | 3 | - | 4 | 3 | 4 | - | - | 3 | 3 |
+| Sat. | 3 | - | 4 | 3 | - | - | - | 3 | 3 |
 |-
-| Carb. | 7 | 4 | 6 | 4 | 6| 3 | 4 | 7 | 7 | 
+| Carb. | 7 | 4 | 6 | 4 | 4 | 3 | 4 | 7 | 7 | 
 |-
-| Sug. | 9 | - | 7 | 5 | 7 | - | - | 9 | 9 | 
+| Sug. | 9 | - | 7 | 5 | - | - | - | 9 | 9 | 
 |-
 | Add. Sug. | - | - | - | - | - | - | - | 10 | - | 
 |-
@@ -54,9 +54,9 @@ The standards compared:
 |-
 | Salt | - | - | - | 7 | - | - | - | - | - |   
 |-
-| Sodium | 6 | - | 8 | - | 8 | - | 6 | 6 | 6 |  
+| Sodium | 6 | - | 8 | - | 5 | - | 6 | 6 | 6 |  
 |-
-| Trans | 4 | - | 5 | - | 5 | - | - | 4 | 4 |   
+| Trans | 4 | - | 5 | - | - | - | - | 4 | 4 |   
 |-
 | Fiber | 8 | - | - | - | - | - | 5 | 8 | 8 |  
 |-
