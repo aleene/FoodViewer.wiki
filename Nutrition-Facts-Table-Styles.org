@@ -21,14 +21,15 @@ There are in the world many ways to present the nutrients of food products. Some
 ** Standards
 The following standard documents have been found for nutrition tables:
 1. Australia New Zealand: [[http://www.foodstandards.gov.au/code/Pages/default.aspx][Australia New Zealand Food Standards Code]]
-1. Canada: [[http://www.inspection.gc.ca/food/labelling/food-labelling-for-industry/nutrition-labelling/eng/1386881685057/1386881685870][Nutrition Labelling]]
-2. Chile: [[https://gain.fas.usda.gov/Recent%20GAIN%20Publications/Food%20and%20Agricultural%20Import%20Regulations%20and%20Standards%20-%20Narrative_Santiago_Chile_11-18-2013.pdf][Decree 977]], [[http://www.quillon.cl/archivo/Etiquetado%20Nutricional.pdf][Etiquetado Nacional]]
-2. China: [[https://members.wto.org/crnattachments/2010/tbt/chn/10_1580_00_x.pdf][In chinese]]( [[https://gain.fas.usda.gov/Recent%20GAIN%20Publications/General%20Rules%20for%20Nutrition%20Labeling%20of%20Prepackaged%20Foods%20_Beijing_China%20-%20Peoples%20Republic%20of_1-9-2013.pdf][Translation]])
-3. Europe: [[Regulation (EU) No 1169/2011][Standard]]
-4. Hong kong: [[http://www.cfs.gov.hk/english/faq/faq_14.html][FAQ]]
-5. India: [[http://fda.up.nic.in/Legislation/regulations_2011/Food%20Safety%20and%20standards%20(Packaging%20and%20Labelling)%20regulation,%202011.pdf][Standard]]
-6. Mexico: [[http://dof.gob.mx/nota_detalle.php?codigo=5137518&fecha=05/04/2010][NOM-051-SCFI/SSA1-2010]]
-6. United States: [[https://www.fda.gov/Food/GuidanceRegulation/GuidanceDocumentsRegulatoryInformation/LabelingNutrition/ucm385663.htm][FDA - new]]
+2. Canada: [[http://www.inspection.gc.ca/food/labelling/food-labelling-for-industry/nutrition-labelling/eng/1386881685057/1386881685870][Nutrition Labelling]]
+3. Chile: [[https://gain.fas.usda.gov/Recent%20GAIN%20Publications/Food%20and%20Agricultural%20Import%20Regulations%20and%20Standards%20-%20Narrative_Santiago_Chile_11-18-2013.pdf][Decree 977]], [[http://www.quillon.cl/archivo/Etiquetado%20Nutricional.pdf][Etiquetado Nacional]]
+4. China: [[https://members.wto.org/crnattachments/2010/tbt/chn/10_1580_00_x.pdf][In chinese]]( [[https://gain.fas.usda.gov/Recent%20GAIN%20Publications/General%20Rules%20for%20Nutrition%20Labeling%20of%20Prepackaged%20Foods%20_Beijing_China%20-%20Peoples%20Republic%20of_1-9-2013.pdf][Translation]])
+5. Europe: [[Regulation (EU) No 1169/2011][Standard]]
+6. Hong kong: [[http://www.cfs.gov.hk/english/faq/faq_14.html][FAQ]]
+7. India: [[http://fda.up.nic.in/Legislation/regulations_2011/Food%20Safety%20and%20standards%20(Packaging%20and%20Labelling)%20regulation,%202011.pdf][Standard]]
+8. Japan: [[http://www.pref.kyoto.jp/en/20171025nutritionfacts.html][Kyoto pref]]
+9. Mexico: [[http://dof.gob.mx/nota_detalle.php?codigo=5137518&fecha=05/04/2010][NOM-051-SCFI/SSA1-2010]]
+10. United States: [[https://www.fda.gov/Food/GuidanceRegulation/GuidanceDocumentsRegulatoryInformation/LabelingNutrition/ucm385663.htm][FDA - new]]
 
 The standards compared:
 |-
