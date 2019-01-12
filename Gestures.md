@@ -9,7 +9,8 @@ There are two gestures implemented specific for this application: **double tap**
 The double tap is used to toggle or cycle between views that are similar:
 * energy - the energy units can be cycled between kJ, Cal and kcal;
 * salt - this nutrition can be be toggled between salt and sodium, which are equivalent;
-* tag-fields - any tag-field can be cycled through 4 types of views of tags. These are based on the views offered by the product-jsons: original (data as entered by the user), interpreted and hierarchy
+* tag-fields - any tag-field can be cycled through 4 types of views of tags. These are based on the views offered by the product-jsons: original (data as entered by the user), interpreted, hierarchy and prefix corrected;
+* headers - all(?) headers can be used to toggle between the local (edited) product and the remote (off) version of a product. This allows the user to see his edits (this option is still work in progress on 12 jan 2019).
 
 
 ## Long press gesture
