@@ -1,4 +1,4 @@
-The application supports many gestures. These gestures are either implied by the operating system or specific for this application.
+The application supports many gestures. These gestures are either implied by the operating system or specific for this application. The application specific gestures are not needed for the daily running of the application and are intended for advanced users only.
 
 # IOS gestures
 
@@ -9,6 +9,7 @@ There are two gestures implemented specific for this application: **double tap**
 The double tap is used to toggle or cycle between views that are similar:
 * energy - the energy units can be cycled between kJ, Cal and kcal;
 * salt - this nutrition can be be toggled between salt and sodium, which are equivalent;
+* tag-fields - any tag-field can be cycled through 4 types of views of tags. These are based on the views offered by the product-jsons: original (data as entered by the user), interpreted and hierarchy
 
 
 ## Long press gesture
