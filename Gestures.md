@@ -6,7 +6,9 @@ The application supports many gestures. These gestures are either implied by the
 There are two gestures implemented specific for this application: **double tap** and **long press**. These two gestures do not interfere with any of the IOS-gestures.
 
 ## Double tap gesture
-The double tap is used to toggle or cycle between views that are similar.
+The double tap is used to toggle or cycle between views that are similar:
+* energy - the energy units can be cycled between kJ, Cal and kcal;
+* salt - this nutrition can be be toggled between salt and sodium, which are equivalent;
 
 
 ## Long press gesture
