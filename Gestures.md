@@ -6,7 +6,11 @@ The application supports many gestures. These gestures are either implied by the
 There are two gestures implemented specific for this application: **double tap** and **long press**. These two gestures do not interfere with any of the IOS-gestures.
 
 ## Double tap gesture
+The double tap is used to toggle or cycle between views that are similar.
+
 
 ## Long press gesture
 The long press gesture can be used to initiate a search of the item under the long press gesture. The item if the long press gesture can be:
 * a tag, for instance a brand, a label, a packaging label, a country, etc. Note that the tag is associated with the header above. So a country-tag under the producer will search something different from the country-tag under the countries where the product is sold.
+* a state, long press any state in the community effort page, and you can initiate a search for that state
+* a contributor. A long press on a contributor can inititiate a search for that contributor.
