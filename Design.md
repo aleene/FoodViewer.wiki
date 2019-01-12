@@ -1,6 +1,9 @@
-# Design principles
+
 ## Apple guidelines
 Follow the Apple guidelines as much as possible and insofar available. This should give usage familiarity to the user of the app. This also means that the standard viewcontrollers offered by Apple will be used.
+
+# [[Gestures]]
+
 
 ## Autolayout
 The app will using autolayout, so that it can be viewed on any size, landscape or portrait. In principle no specific designs for specific size classes will be used. 
