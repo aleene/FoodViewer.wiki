@@ -5,11 +5,9 @@ The application supports many gestures. These gestures are either implied by the
 ## single tap
 This is the basic gesture and can be found everywhere. The operating specific behaviours used are:
 
-### disclosure tap
-Tapping on a cell that has a disclosure indicator, will open the corresponding view. This can be more information about a product or image.
-
-### button
-Tapping on a button can open another view (preferences, scan, etc). Or they can initiate an action (share, save, add e, etc).
+* Disclosure tap - Tapping on a cell that has a disclosure indicator, will open the corresponding view. This can be more information about a product or image;
+* Button - Tapping on a button can open another view (preferences, scan, etc). Or they can initiate an action (share, save, add e, etc);
+* Pages-indicator - tapping on the left or right of pages indicator (the row with dots), will backward or forward the pages;
 
 ## swipe up/down gesture
 This is the standard gesture for scrolling on a page
