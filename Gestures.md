@@ -3,19 +3,27 @@ The application supports many gestures. These gestures are either implied by the
 # IOS gestures
 
 ## single tap
+This is the basic gesture and can be found everywhere. The operating specific behaviours used are:
 
-## swipe up/down
+### disclosure tap
+Tapping on a cell that has a disclosure indicator, will open the corresponding view. This can be more information about a product or image.
+
+### button
+Tapping on a button can open another view (preferences, scan, etc). Or they can initiate an action (share, save, add e, etc).
+
+## swipe up/down gesture
 This is the standard gesture for scrolling on a page
 
-## swipe left/right
+## swipe left/right gesture
 This is the standard gesture (alternate) for changing pages.
 
-## single finger swipe down
+## single finger swipe down gesture
 On any (?) product page, this will refresh the data, i.e. the latest data will be downloaded from OFF.
 
 # Application gestures
-There are three gestures implemented specific for this application: **double tap**, **long press**, **two finger swipe down**. These two gestures do not interfere with any of the IOS-gestures.
+There are four gestures implemented specific for this application: **single tap**, **double tap**, **long press**, **two finger swipe down**. These two gestures do not interfere with any of the IOS-gestures.
 
+## Single tap gesture
 ## Double tap gesture
 The double tap is used to toggle or cycle between views that are similar:
 * energy - the energy units can be cycled between kJ, Cal and kcal;
