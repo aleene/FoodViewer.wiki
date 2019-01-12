@@ -10,11 +10,17 @@ The scanning view can be opened by tapping on the button in the top bar on the p
 ### Typing
 The barcode can also be typed if the scanning does not work. The field for this is available at the top of the products page. One might need to swipe down to reveal the field. Tap on the field and enter the code. Tap enter to start the search on OFF.
 
+## Viewing
+If the product is available on OFF, it will be downloaded to Foodviewer. In the products view one can see a summary with the most important aspects of a product.
+
+
+
 ## History
-The last 100 products one has specified are available on the products page. Just scroll down to see your previously scanned products.
+The last 100 products one has specified are available on the products page. Just scroll down to see your previously scanned products. The latest product downloads are also available within FoodViewer, so they can also be seen offline.
 
 # Create
 
 # Search
 
+# Preferences
 
