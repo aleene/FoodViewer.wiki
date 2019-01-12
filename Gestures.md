@@ -22,8 +22,11 @@ On any (?) product page, this will refresh the data, i.e. the latest data will b
 There are four gestures implemented specific for this application: **single tap**, **double tap**, **long press**, **two finger swipe down**. These two gestures do not interfere with any of the IOS-gestures.
 
 ## Single tap gesture
+Tapping on a state in the community efforts page will move to the corresponding product page. This is useful to quickly edit the missing data.
+
 ## Double tap gesture
 The double tap is used to toggle or cycle between views that are similar:
+* name/generic name/ingredients - cycles through the various languages of the product;
 * energy - the energy units can be cycled between kJ, Cal and kcal;
 * salt - this nutrition can be be toggled between salt and sodium, which are equivalent;
 * tag-fields - any tag-field can be cycled through 4 types of views of tags. These are based on the views offered by the product-jsons: original (data as entered by the user), interpreted, hierarchy and prefix corrected;
