@@ -2,9 +2,15 @@ The application supports many gestures. These gestures are either implied by the
 
 # IOS gestures
 
-# single tap
+## single tap
 
-# single finger swipe down
+## swipe up/down
+This is the standard gesture for scrolling on a page
+
+## swipe left/right
+This is the standard gesture (alternate) for changing pages.
+
+## single finger swipe down
 On any (?) product page, this will refresh the data, i.e. the latest data will be downloaded from OFF.
 
 # Application gestures
