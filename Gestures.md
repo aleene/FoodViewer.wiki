@@ -14,9 +14,7 @@ This is the standard gesture for scrolling on a page
 
 ## swipe left/right gesture
 This is the standard gesture (alternate) for changing pages.
-
-## swipe right from the edge gesture
-This gesture is only relevant on the iPad in portrait mode. It will reveal the products pane.
+The gesture hqs an additional meaning on the iPad in portrait mode. It will reveal the products pane (right) or hides it (left).
 
 ## single finger swipe down gesture
 On any (?) product page, this will refresh the data, i.e. the latest data will be downloaded from OFF.
